@@ -28,6 +28,9 @@ Here is an overview of what each UI element in the mod manager does:
 11. Move any selected disabled mods to the enabled mods listbox.
 12. Move any selected enabled mods to the disabled mods listbox.
 
+
+Once you have chosen which mods you want enabled, click apply mods, and then launch lolcustomskin.
+
 ## Mod Format
 
 In the same directory as the LCS Mod Manager program, there is a `mods/` folder. All mods should be added to this folder.
