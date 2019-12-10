@@ -52,7 +52,7 @@ mods/
  ...
 ```
 
-So for modders, you should wrap the top level directories in a folder with the name of your mod, and users should select this folder when adding a mod folder. There is currently no support for .WAD modded files created by lolcustomskin-tools, but this may come in a future update. Extracting a zip folder to the mods directory will be implemented in the next update.
+So for modders, you should wrap the top level directories in a folder with the name of your mod, and users should select this folder when adding a mod folder. There is currently no support for .WAD modded files created by lolcustomskin-tools, but this may come in a future update.
 
 ## Asset Conflict
 
